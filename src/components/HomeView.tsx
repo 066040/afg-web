@@ -1,4 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
+import AnkaraClock from "@/components/AnkaraClock";
+import HeroDrive from "@/components/HeroDrive";
 import ProjectVisual, { Marks } from "@/components/ProjectVisual";
 import { ARCHIVE, PROJECTS, TRACK_LABEL } from "@/data/projects";
 import { SITE } from "@/data/site";
@@ -41,7 +44,9 @@ export default function HomeView({ lang }: { lang: Lang }) {
     <main>
       {/* ───────────── HERO ───────────── */}
       <section className="relative overflow-hidden">
+        <div className="ambient pointer-events-none absolute inset-0" />
         <div className="grid-bg pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+        <HeroDrive lang={lang} />
         <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-14 md:px-8 md:pb-24 md:pt-20">
           <div className="mono after-intro mb-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[11px] tracking-[0.2em] text-ink-3">
             <span className="text-signal">00 — IGNITION</span>
@@ -50,18 +55,15 @@ export default function HomeView({ lang }: { lang: Lang }) {
           </div>
 
           <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1fr)_300px] xl:grid-cols-[minmax(0,1fr)_340px]">
-            <h1 className="wide text-[clamp(46px,8.2vw,150px)] font-black uppercase leading-[0.86]">
-              <span className="rise block overflow-hidden">
-                <span>Ahmet</span>
-              </span>
-              <span className="rise d1 block overflow-hidden">
-                <span>Furkan</span>
-              </span>
-              <span className="rise d2 block overflow-hidden">
-                <span>
-                  Göktaş<span className="text-signal">.</span>
+            <h1 className="wide text-[clamp(34px,5.6vw,92px)] font-black leading-[0.95]">
+              {t.heroTitle.map((line, i) => (
+                <span key={line} className={`rise block overflow-hidden ${["", "d1", "d2"][i]}`}>
+                  <span>
+                    {line}
+                    {i === t.heroTitle.length - 1 && <span className="text-signal">.</span>}
+                  </span>
                 </span>
-              </span>
+              ))}
             </h1>
 
             <aside className="after-intro relative mx-auto w-full max-w-[340px] lg:mx-0" aria-label="ID">
@@ -72,16 +74,22 @@ export default function HomeView({ lang }: { lang: Lang }) {
                 <div className="relative flex items-center justify-between">
                   <span className="mono text-[10px] tracking-[0.25em] text-signal">{t.idTag}</span>
                   <span className="mono flex items-center gap-1.5 text-[10px] tracking-[0.2em] text-ink-3">
-                    <span className="blink text-ok">●</span> ONLINE
+                    <span className="blink text-ok">●</span> <AnkaraClock />
                   </span>
                 </div>
 
                 <div className="relative">
-                  <div
-                    className="wide select-none text-[92px] font-black leading-none text-transparent"
-                    style={{ WebkitTextStroke: "1.5px rgba(236,233,227,0.85)" }}
-                  >
-                    AFG<span className="text-signal" style={{ WebkitTextStroke: "0" }}>.</span>
+                  <div className="flex items-end justify-between gap-4">
+                    <div className="wide text-[26px] font-black uppercase leading-[1.08] text-ink xl:text-[30px]">
+                      Ahmet
+                      <br />
+                      Furkan
+                      <br />
+                      Göktaş<span className="text-signal">.</span>
+                    </div>
+                    <div className="id-photo relative h-[104px] w-[84px] shrink-0 overflow-hidden rounded-[3px] border border-line-2">
+                      <Image src="/profile.jpg" alt={t.photoAlt} fill sizes="200px" priority className="object-cover" />
+                    </div>
                   </div>
                   <dl className="mono mt-5 space-y-1.5 text-[11px]">
                     {t.idRows.map(([k, v]) => (
@@ -94,7 +102,7 @@ export default function HomeView({ lang }: { lang: Lang }) {
                 </div>
 
                 <blockquote className="relative">
-                  <p className="wide text-xl font-extrabold leading-tight text-ink">
+                  <p className="wide text-xl font-extrabold leading-tight text-ink lg:text-base xl:text-xl">
                     <span className="text-signal">“</span>
                     {t.motto}
                     <span className="text-signal">”</span>

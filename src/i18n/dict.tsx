@@ -8,11 +8,12 @@ const en = {
     nav: { home: "Home", projects: "Projects", contact: "Contact" },
     role: "Computer Engineer",
     city: "Ankara, Türkiye",
+    heroTitle: ["CODE THAT", "RUNS INSIDE", "THE MACHINE"],
     heroLead: (
       <>
         I build things that <span className="text-ink">drive, sense and talk</span> — embedded systems,
-        vehicle software and the tools around them. I started out wanting to be a mechanical engineer;
-        now I write the code that runs inside the machine.
+        vehicle software and the tools around them. I started out wanting to be a mechanical engineer
+        and ended up on the code side.
       </>
     ),
     seeWork: "See the work ↓",
@@ -56,6 +57,15 @@ const en = {
     replay: "↻ REPLAY IGNITION",
     builtBy: "DESIGNED & BUILT BY AHMET FURKAN GÖKTAŞ",
     fig: "FIG. 01 — A. F. GÖKTAŞ",
+    drive: {
+      idle: "MOVE THE MOUSE",
+      idleTouch: "TAP TO DRIVE",
+      drive: "YOU'RE DRIVING",
+      parked: "PARKED",
+      park: "Park the car",
+      start: "Start the car",
+    },
+    photoAlt: "Portrait of Ahmet Furkan Göktaş",
     idTag: "ID · AFG-00",
     idRows: [
       ["ROLE", "Computer engineer"],
@@ -71,11 +81,12 @@ const tr: typeof en = {
     nav: { home: "Ana sayfa", projects: "Projeler", contact: "İletişim" },
     role: "Bilgisayar Mühendisi",
     city: "Ankara, Türkiye",
+    heroTitle: ["MAKİNENİN", "İÇİNDE", "ÇALIŞAN KOD"],
     heroLead: (
       <>
         <span className="text-ink">Hareket eden, algılayan ve konuşan</span> şeyler yapıyorum — gömülü
         sistemler, araç yazılımları ve bunların etrafındaki araçlar. Makine mühendisi olmak isteyerek
-        başladım; şimdi makinenin içinde çalışan kodu yazıyorum.
+        başladım, yolum koda çıktı.
       </>
     ),
     seeWork: "Projeleri gör ↓",
@@ -119,6 +130,15 @@ const tr: typeof en = {
     replay: "↻ GİRİŞİ TEKRARLA",
     builtBy: "TASARIM VE KOD: AHMET FURKAN GÖKTAŞ",
     fig: "ŞEK. 01 — A. F. GÖKTAŞ",
+    drive: {
+      idle: "MOUSE'U OYNAT",
+      idleTouch: "SÜRMEK İÇİN DOKUN",
+      drive: "SÜRÜCÜ SENSİN",
+      parked: "PARK",
+      park: "Arabayı park et",
+      start: "Arabayı çalıştır",
+    },
+    photoAlt: "Ahmet Furkan Göktaş, portre",
     idTag: "KİMLİK · AFG-00",
     idRows: [
       ["ROL", "Bilgisayar mühendisi"],
