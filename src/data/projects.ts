@@ -929,6 +929,55 @@ export const PROJECTS: Project[] = [
       ],
     },
   },
+  {
+    slug: "smart-home-simulation",
+    code: "AFG-15",
+    title: "My Sweet Home",
+    track: "software",
+    stack: ["C++98", "Design Patterns", "CMake", "Git"],
+    links: [{ kind: "source", href: "https://github.com/emreozdere45-max/Msh-smart-home" }],
+    media: [{ type: "image", src: "/work/msh-security.webp" }],
+    en: {
+      tagline: "A smart home in the terminal, built by five people.",
+      summary:
+        "A console smart home simulation for the CENG 464 Design Patterns course, made by a team of five. I was responsible for the security system: when a camera sees motion, the alarm rings, the lights turn on and the police are called, in that order and without a way to stop it. Each step is a separate handler in a Chain of Responsibility.",
+      role: "Team of 5 — security module, menu pages, final merge",
+      year: "2026",
+      highlights: [
+        "Security system with Chain of Responsibility: alarm, lights, police",
+        "Broken and removed lights are skipped; the others return to their previous state",
+        "Home status, manual, about and shutdown pages, and the log file",
+        "Merged the team's branches into one working program",
+        "Code drafted with AI assistance; I ran the tests and the integration",
+      ],
+      spec: [
+        ["Course", "CENG 464"],
+        ["Team", "5 people"],
+        ["My pattern", "Chain of Responsibility"],
+      ],
+      captions: ["Program output when a camera detects motion"],
+    },
+    tr: {
+      tagline: "Beş kişinin yaptığı, terminalde çalışan bir akıllı ev.",
+      summary:
+        "CENG 464 Design Patterns dersi için beş kişilik ekiple yaptığımız konsol tabanlı akıllı ev simülasyonu. Ben güvenlik sisteminden sorumluydum: kamera hareket görünce sırayla alarm çalıyor, ışıklar yanıyor ve polis aranıyor; bu sıra durdurulamıyor. Her adım, Chain of Responsibility zincirinde ayrı bir halka.",
+      role: "5 kişilik ekip — güvenlik modülü, menü ekranları, son birleştirme",
+      year: "2026",
+      highlights: [
+        "Chain of Responsibility ile güvenlik sistemi: alarm, ışıklar, polis",
+        "Bozuk ve silinmiş lambalar atlanıyor, diğerleri eski haline dönüyor",
+        "Ev durumu, kılavuz, hakkında ve kapanış ekranları ile log dosyası",
+        "Ekibin branch'lerini tek bir çalışan programda birleştirdim",
+        "Kod taslaklarında yapay zekâ desteği kullandım; testleri ve birleştirmeyi ben yaptım",
+      ],
+      spec: [
+        ["Ders", "CENG 464"],
+        ["Ekip", "5 kişi"],
+        ["Benim pattern'ım", "Chain of Responsibility"],
+      ],
+      captions: ["Kamera hareket algıladığında programın çıktısı"],
+    },
+  },
 ];
 
 /** Older / smaller work, listed compactly. */
